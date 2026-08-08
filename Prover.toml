@@ -1,0 +1,20 @@
+voter_secret_key = "222"
+election_identifier = "1"
+candidate_selection = "1"
+expected_merkle_root = "0x1bb9bf4e10ee33ced7b89bc15d9934a73b839f49922f782cb9065a9488ef516b"
+return = "0x052810f592d871b33cba68fdae33ff6e7533a247af5300d012f905be8e01615f"
+
+sibling_hashes = [
+  "0x08fd91bb33762968cde1a2982176158cdb1534a656575b4685958b220ffc59d0",
+  "0x251882da68da5dea7dcb1ba14f51bca46ee85157ce4146198d72dd959b51bae6",
+  "0", "0", "0", "0", "0", "0", "0", "0",
+  "0", "0", "0", "0", "0", "0", "0", "0",
+  "0", "0"
+]
+
+i_am_left_child = [
+  "0", "1",
+  "0", "0", "0", "0", "0", "0", "0", "0",
+  "0", "0", "0", "0", "0", "0", "0", "0",
+  "0", "0"
+]
